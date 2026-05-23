@@ -366,36 +366,58 @@
       cursor:pointer;
     }
 
-    @media(max-width:900px){
 
-      .hero{
-        flex-direction:column;
-        justify-content:center;
-        text-align:center;
-      }
+@media(max-width:900px){
 
-      .hero::after{
-        width:420px;
-        height:420px;
-        right:50%;
-        transform:translateX(50%);
-        bottom:0;
-        opacity:0.4;
-      }
+  .hero{
+    flex-direction:column;
+    justify-content:flex-start;
+    text-align:center;
+    padding:140px 20px 80px;
+    min-height:auto;
+  }
 
-      .hero-text h1{
-        font-size:48px;
-      }
+  .hero::after{
+    position:relative;
+    content:"";
+    display:block;
+    width:280px;
+    height:280px;
+    margin:40px auto 0;
+    right:auto;
+    bottom:auto;
+    transform:none;
+    opacity:1;
 
-      nav{
-        display:none;
-      }
+    background:url('kulaklık.png') no-repeat center;
+    background-size:contain;
+  }
 
-      .popup{
-        width:100%;
-      }
+  .hero-text{
+    max-width:100%;
+  }
 
-    }
+  .hero-text h1{
+    font-size:34px !important;
+    line-height:1.2;
+    margin-bottom:20px;
+  }
+
+  .hero-text p{
+    font-size:16px;
+    line-height:1.7;
+    margin-bottom:25px;
+  }
+
+  nav{
+    display:none;
+  }
+
+  .popup{
+    width:100%;
+  }
+
+}
 
   </style>
 </head>
